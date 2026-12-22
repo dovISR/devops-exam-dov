@@ -1,0 +1,11 @@
+##1##
+to see what path im in you run pwd
+and to move one back you do cd .. (cd for change dir and .. for one back)
+##2##
+do run two commands and only run the second if the first worked run this:
+mkdir logs && touch logs/app.log
+##3##
+to save the output of any command to a file use > or >>
+so for this one run this:
+ls /etc>.etc_list.txt
+
