@@ -1,0 +1,4 @@
+a6853c8 for now last linux answers
+8474987 add linux answers
+a561ef5 started setting up the repo for the exeam of the teacher
+2435784 first commit
