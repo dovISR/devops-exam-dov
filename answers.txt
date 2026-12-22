@@ -28,3 +28,21 @@ WHERE name = Pen;
 Q10
 Laptop Desk Chair
 
+1
+git add stages the changes (a status where its somewhat saved but not final)
+git commit totally saves it and git makes a snapshot of the status
+(to run git commit git add is needed)
+2
+git is the software which runs on local machine and on cloud.
+github is a server that runs git on the cloud.
+commit saves is in git but that is still local. push sends it to the server runnig git, which in many cases is github.
+so its safer to push the commit to a cloud server of git.
+3
+a good commit will be "added new fetures such as port number ..."
+a bad one will be "this is a new version"
+4
+where is mysql is a condition that only runs the last command if its true
+and if one will run delete without where is will delete the full table
+5
+primary key means that this is the id of the table and sql it self will take care of the id to add then and make the each have their own.
+thats why there was no need to add it youself, mysql does it for you where you set it to be type of primary key
