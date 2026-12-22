@@ -8,4 +8,8 @@ mkdir logs && touch logs/app.log
 to save the output of any command to a file use > or >>
 so for this one run this:
 ls /etc>.etc_list.txt
+##4##
+> writes to the file and  will over ride what is there already
+>> add (appends) to the end of the file
+
 
